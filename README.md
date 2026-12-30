@@ -48,7 +48,7 @@
 
 ## 5\. Dashboard preview
 
-!\[Dashboard](screenshots/dashboard.png)
+![Amazon India Sales Dashboard](screenshots/dashboard.png)
 
 ## 6\. Key findings
 
